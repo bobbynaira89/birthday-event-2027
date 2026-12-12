@@ -1,30 +1,5 @@
 # Now Thank We All Our God
 
-## English
-
-### Verse 1
-
-Now thank we all our God with heart and hands and voices,<br>
-who wondrous things has done, in whom his world rejoices;<br>
-who from our mothers' arms has blessed us on our way<br>
-with countless gifts of love, still is ours today.
-
-### Verse 2
-
-O may this bounteous God, through all our life be near us,<br>
-with ever joyful hearts and blessed peace to cheer us,<br>
-to keep us in his grace, and guide us when perplexed,<br>
-and free us from all ills of this world and in the next.
-
-### Verse 3
-
-All praise and thanks to God, the Father now be given,<br>
-the Son and Spirit blest, who reign in highest heaven,<br>
-the one eternal God, whom heaven and earth adore;<br>
-for thus it was, is now, and shall be evermore.
-
-Translated by Catherine Winkworth (1858)
-
 ## German
 
 ### Nun danket alle Gott
@@ -51,6 +26,31 @@ ihm, dem dreiein'gen Gott, wie es im Anfang war<br>
 und ist und bleiben wird so jetzt und immerdar.
 
 Martin Rinckart (1636)
+
+## English
+
+### Verse 1
+
+Now thank we all our God with heart and hands and voices,<br>
+who wondrous things has done, in whom his world rejoices;<br>
+who from our mothers' arms has blessed us on our way<br>
+with countless gifts of love, still is ours today.
+
+### Verse 2
+
+O may this bounteous God, through all our life be near us,<br>
+with ever joyful hearts and blessed peace to cheer us,<br>
+to keep us in his grace, and guide us when perplexed,<br>
+and free us from all ills of this world and in the next.
+
+### Verse 3
+
+All praise and thanks to God, the Father now be given,<br>
+the Son and Spirit blest, who reign in highest heaven,<br>
+the one eternal God, whom heaven and earth adore;<br>
+for thus it was, is now, and shall be evermore.
+
+Translated by Catherine Winkworth (1858)
 
 ## Yoruba
 
