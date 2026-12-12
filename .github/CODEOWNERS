@@ -1,0 +1,5 @@
+# Repository-wide code ownership
+* @bobbynaira89
+
+# Protect the repository configuration
+/.github/ @bobbynaira89
