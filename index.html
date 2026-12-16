@@ -1,10 +1,295 @@
 <!doctype html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#a87924"><meta name="description" content="Abiodun's 50th birthday celebration."><title>Abiodun at 50</title><link rel="stylesheet" href="styles.css"></head>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#183b32">
+  <meta name="description" content="Join us as we celebrate Abiodun at 50. Fifty years of grace, love and gratitude.">
+
+  <title>Abiodun at 50 | A Celebration of Grace</title>
+
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+
 <body>
-  <header class="site-header"><a class="brand" href="index.html" aria-label="Abiodun at 50, home"><span class="brand-mark">A</span><span><strong>Abiodun at 50</strong><small>Thankful for God&rsquo;s goodness</small></span></a><nav class="page-nav" aria-label="Event pages"><a href="index.html" aria-current="page">Home</a><a href="program.html">Program</a><a href="hymn.html">Hymn</a><a href="menu.html">Menu</a></nav></header>
+
+  <!-- HEADER -->
+  <header class="site-header">
+
+    <a class="brand" href="index.html" aria-label="Abiodun at 50, home">
+      <span class="brand-mark">A</span>
+
+      <span class="brand-copy">
+        <strong>ABIODUN AT 50</strong>
+        <small>A Celebration of Grace</small>
+      </span>
+    </a>
+
+    <nav class="page-nav" aria-label="Event pages">
+      <a href="index.html" aria-current="page" data-i18n="navHome">Home</a>
+      <a href="program.html" data-i18n="navProgram">Program</a>
+      <a href="hymn.html" data-i18n="navHymn">Hymn</a>
+      <a href="menu.html" data-i18n="navMenu">Menu</a>
+    </nav>
+
+    <div class="language-switcher site-language">
+      <label for="site-language" data-i18n="languageLabel">Language</label>
+
+      <select id="site-language" aria-label="Choose website language"
+        style="border:0;background:transparent;color:var(--green);font:inherit;font-size:11px;font-weight:600;cursor:pointer;">
+        <option value="en">English</option>
+        <option value="de">Deutsch</option>
+        <option value="yo">Yorùbá</option>
+      </select>
+    </div>
+
+  </header>
+
+
+  <!-- MAIN CONTENT -->
   <main class="home-page">
-    <section class="welcome-panel"><p class="eyebrow">Saturday, 2 January 2027</p><h1>Welcome to<br><span>Abiodun at 50</span></h1><p class="intro">Thank you for joining us for an afternoon of thanksgiving, music, memories and good food.</p><p class="time-callout"><span>Celebration begins</span><strong>16:00</strong></p></section>
-    <section class="quick-links" aria-label="Event guide"><a href="program.html"><span>01</span><strong>Follow the program</strong><small>See the order of today&rsquo;s celebration</small></a><a href="hymn.html"><span>02</span><strong>Sing along</strong><small>Read the hymn in your preferred language</small></a><a href="menu.html"><span>03</span><strong>Explore the menu</strong><small>Browse today&rsquo;s food and refreshments</small></a></section>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+
+      <div class="hero-copy">
+
+        <p class="eyebrow" data-i18n="eventDate">
+          <span class="eyebrow-line"></span>
+          SATURDAY, 2 JANUARY 2027
+        </p>
+
+        <p class="hero-kicker">
+          <span data-i18n="welcome">Welcome to</span>
+          <span aria-hidden="true"> </span>
+          <span>a Special Celebration</span>
+        </p>
+
+        <h1>
+          Abiodun
+          <br>
+          <em>at 50.</em>
+        </h1>
+
+        <p class="hero-description" data-i18n="homeIntro">
+          Thank you for joining us for an afternoon of thanksgiving,
+          music, memories and good food.
+        </p>
+
+        <p class="hero-description" style="margin-top:-15px;">
+          Fifty remarkable years. Countless blessings.
+          A beautiful journey worth celebrating.
+          We look forward to sharing this special occasion with you.
+        </p>
+
+        <div class="hero-details">
+
+          <div>
+            <span class="detail-label">THE OCCASION</span>
+            <strong>Golden Jubilee · 50 Years</strong>
+          </div>
+
+          <div>
+            <span class="detail-label" data-i18n="celebrationBegins">
+              CELEBRATION BEGINS
+            </span>
+            <strong>16:00</strong>
+          </div>
+
+        </div>
+
+        <a href="program.html" class="primary-link">
+          <span data-i18n="followProgram">Explore the Celebration</span>
+          <span aria-hidden="true">→</span>
+        </a>
+
+      </div>
+
+
+      <!-- ANNIVERSARY FEATURE PANEL -->
+      <figure class="hero-image-wrap">
+
+        <div class="hero-image" role="img" aria-label="Abiodun at 50, Golden Jubilee celebration" style="
+            min-height:420px;
+            display:flex;
+            flex-direction:column;
+            align-items:center;
+            justify-content:center;
+            text-align:center;
+            background:linear-gradient(145deg,#102a24,#24483b);
+            color:#fffefa;
+            padding:30px;
+          ">
+
+          <span style="
+            color:#d8c49a;
+            font-size:10px;
+            font-weight:700;
+            letter-spacing:.32em;
+            text-transform:uppercase;
+          ">
+            A Life of Grace
+          </span>
+
+          <span style="
+            display:block;
+            margin:12px 0 -12px;
+            color:#d8c49a;
+            font-family:'Playfair Display',Georgia,serif;
+            font-size:clamp(115px,15vw,190px);
+            font-weight:400;
+            line-height:1;
+            letter-spacing:-.08em;
+          ">
+            50
+          </span>
+
+          <span style="
+            width:65px;
+            height:1px;
+            margin:24px 0;
+            background:#b9975b;
+          "></span>
+
+          <span style="
+            color:#fffefa;
+            font-family:'Playfair Display',Georgia,serif;
+            font-size:clamp(25px,3vw,38px);
+            letter-spacing:.12em;
+          ">
+            ABIODUN
+          </span>
+
+          <span style="
+            margin-top:13px;
+            color:#d8c49a;
+            font-size:9px;
+            font-weight:600;
+            letter-spacing:.28em;
+          ">
+            GOLDEN JUBILEE
+          </span>
+
+          <span style="
+            margin-top:35px;
+            color:rgba(255,255,255,.65);
+            font-family:'Playfair Display',Georgia,serif;
+            font-size:15px;
+            font-style:italic;
+          ">
+            Fifty Years of Grace & Gratitude
+          </span>
+
+        </div>
+
+        <figcaption>
+          A remarkable journey. A beautiful milestone.
+        </figcaption>
+
+      </figure>
+
+      <span class="hero-ornament" aria-hidden="true">50</span>
+
+    </section>
+
+
+    <!-- WELCOME MESSAGE -->
+    <section class="welcome-strip">
+
+      <p class="eyebrow">
+        <span class="eyebrow-line"></span>
+        A MOMENT TO REMEMBER
+        <span class="eyebrow-line"></span>
+      </p>
+
+      <h2>
+        Fifty Years of Grace.<br>
+        A Lifetime of Gratitude.
+      </h2>
+
+      <p>
+        Every year tells a story. Every blessing is a reason
+        to give thanks. Today, we celebrate a wonderful life,
+        cherished memories and the promise of beautiful years ahead.
+      </p>
+
+    </section>
+
+
+    <!-- EVENT GUIDE -->
+    <section class="event-links" aria-label="Explore the celebration">
+
+      <a href="program.html" class="event-card">
+
+        <span class="card-number">01 / THE CELEBRATION</span>
+        <span class="card-arrow" aria-hidden="true">↗</span>
+
+        <h3 data-i18n="followProgram">The Programme</h3>
+
+        <p data-i18n="programTeaser">
+          Discover the moments and order of today's celebration.
+        </p>
+
+        <span class="card-cta">
+          Discover the programme →
+        </span>
+
+      </a>
+
+
+      <a href="hymn.html" class="event-card">
+
+        <span class="card-number">02 / SONGS OF THANKSGIVING</span>
+        <span class="card-arrow" aria-hidden="true">↗</span>
+
+        <h3 data-i18n="singAlong">The Hymn</h3>
+
+        <p data-i18n="hymnTeaser">
+          Join us in songs of thanksgiving and praise.
+        </p>
+
+        <span class="card-cta">
+          Read the hymn →
+        </span>
+
+      </a>
+
+
+      <a href="menu.html" class="event-card">
+
+        <span class="card-number">03 / DINING & HOSPITALITY</span>
+        <span class="card-arrow" aria-hidden="true">↗</span>
+
+        <h3 data-i18n="exploreMenu">The Menu</h3>
+
+        <p data-i18n="menuTeaser">
+          Discover the food and refreshments prepared for the occasion.
+        </p>
+
+        <span class="card-cta">
+          Explore the menu →
+        </span>
+
+      </a>
+
+    </section>
+
   </main>
-  <footer class="site-footer">With love, for Abiodun&rsquo;s 50th</footer>
-</body></html>
+
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+
+    <span>ABIODUN AT 50</span>
+
+    <p data-i18n="footer">
+      With love, for Abiodun's 50th
+    </p>
+
+  </footer>
+
+</body>
+
+</html>
