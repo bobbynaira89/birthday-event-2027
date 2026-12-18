@@ -1244,6 +1244,7 @@ body.inner-page {
     line-height: 1.9;
   }
 }
+
 /* ==========================================
    SHARED GOLDEN CELEBRATION PHOTOGRAPH
    Final layout overrides — December 2026
@@ -1253,12 +1254,10 @@ body.celebration-home,
 body.inner-page {
   background-color: #050403;
   background-image:
-    linear-gradient(
-      90deg,
+    linear-gradient(90deg,
       rgba(5, 4, 3, .20) 0%,
       rgba(5, 4, 3, .12) 48%,
-      rgba(5, 4, 3, .03) 100%
-    ),
+      rgba(5, 4, 3, .03) 100%),
     url("resources/images/abiodun-golden-background.png");
   background-size: cover;
   background-position: center top;
@@ -1427,6 +1426,7 @@ body.inner-page {
    ========================================== */
 
 @media (max-width: 850px) {
+
   .celebration-copy,
   .golden-welcome,
   .event-links {
@@ -1445,6 +1445,7 @@ body.inner-page {
    ========================================== */
 
 @media (max-width: 640px) {
+
   body.celebration-home,
   body.inner-page {
     background-size: auto 100vh;
@@ -1565,12 +1566,10 @@ body.inner-page::before {
   left: 0;
   z-index: -1;
   background-image:
-    linear-gradient(
-      90deg,
+    linear-gradient(90deg,
       rgba(5, 4, 3, .20),
       rgba(5, 4, 3, .12) 48%,
-      rgba(5, 4, 3, .03)
-    ),
+      rgba(5, 4, 3, .03)),
     url("resources/images/abiodun-golden-background.png");
   background-size: cover;
   background-position: center top;
@@ -1597,6 +1596,7 @@ body.inner-page::before {
 }
 
 @media (max-width: 640px) {
+
   body.celebration-home::before,
   body.inner-page::before {
     top: 70px;
@@ -1607,5 +1607,68 @@ body.inner-page::before {
   .site-header {
     padding-left: 18px;
     padding-right: 18px;
+  }
+}
+
+/* ==========================================
+   FINAL HOMEPAGE TRANSPARENCY AND CLEANUP
+   ========================================== */
+
+/* Main celebration text panel */
+.celebration-copy {
+  width: min(590px, 54%);
+  padding: 30px 24px;
+  background: rgba(5, 4, 3, 0.86);
+  border: none !important;
+  outline: none;
+  box-shadow: none;
+}
+
+/* Welcome section — match the main panel */
+.golden-welcome {
+  background: rgba(5, 4, 3, 0.86);
+  border: none !important;
+  outline: none;
+  box-shadow: none;
+}
+
+/* Remove the line separating the two sections */
+.celebration-hero {
+  border: none !important;
+  border-bottom: none !important;
+}
+
+/* Remove the decorative frame */
+.celebration-hero::before,
+.celebration-hero::after {
+  display: none !important;
+  content: none !important;
+}
+
+/* Remove all welcome-section decorative lines */
+.golden-welcome::before,
+.golden-welcome::after {
+  display: none !important;
+  content: none !important;
+}
+
+/* Keep both panels consistent on mobile */
+@media (max-width: 640px) {
+
+  .celebration-copy,
+  .golden-welcome {
+    width: 100%;
+    background: rgba(5, 4, 3, 0.86);
+    border: none !important;
+    box-shadow: none;
+  }
+
+  .celebration-copy {
+    padding: 25px 15px;
+  }
+
+  .golden-welcome {
+    margin-top: 20px;
+    padding: 25px 15px;
   }
 }
