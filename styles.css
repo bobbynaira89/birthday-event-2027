@@ -1672,3 +1672,23 @@ body.inner-page::before {
     padding: 25px 15px;
   }
 }
+
+/* KEEP HEADER VISIBLE WHILE SCROLLING */
+.site-header {
+  position: sticky !important;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  box-sizing: border-box;
+  background: rgba(5, 4, 3, 0.96);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+/* Keep page content below the header */
+body.celebration-home,
+body.inner-page {
+  overflow-x: hidden;
+}
