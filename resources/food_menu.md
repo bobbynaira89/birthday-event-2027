@@ -2,53 +2,53 @@
 
 ## Starters
 
-- Pumpkin goat pepper soup (very hot)
+- Pumpkin goat pepper soup (very spicy)
 - Miniature chicken pies
 - Samosas and spring rolls
 - Turkey meatballs
 - Breads and rolls
-- Stuffed Akara (hot)
+- Stuffed àkàrà (spicy)
 
 ## Mains
 
-- Nigerian Jollof rice (hot)
+- Nigerian jollof rice (spicy)
 - Variegated fried rice
-- Native Ofada rice
+- Native òfadà rice
 - Potato puree fufu
-- Kaese spaetzle
+- Käse spätzle
 - Rosemary potatoes
-- Yam Asaro with prawns
+- Yam àsáró with prawns
 
 ## Soups and Sauces
 
-- Assorted Ofada sauce (hot)
-- Beef Egusi sauce (hot)
-- Shrimp Efo riro
+- Assorted òfadà sauce (spicy)
+- Beef ègúsí sauce (spicy)
+- Shrimp èfó rírò
 - Beef stroganoff
 - Lemon pepper sauce
 
 ## Meats and Fish
 
-- Stewed Turkey (hot)
-- Jerk chicken drumsticks (very hot)
-- Fried Hake cutlets
-- Suya skewers (hot)
+- Stewed turkey (spicy)
+- Jerk chicken drumsticks (very spicy)
+- Fried hake cutlets
+- Suya skewers (spicy)
 
 ## Sides
 
 - Pasta salad
 - Fried plantains
-- Grilled gizzard kebobs (hot)
+- Grilled gizzard kebabs (spicy)
 - Herbed corn on the cob
 - Breads and rolls
 - Mixed steamed veggies
-- Coconut Tempura shrimps
+- Coconut tempura shrimps
 
 ## Desserts
 
 - Fruit cups
 - Lebkuchen brownies (with nuts)
-- Ginger Puff-puffs
+- Ginger puff-puffs
 - Pumpkin muffins
 - Native coconut candy
 - Lemon blondies
