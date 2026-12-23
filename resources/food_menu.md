@@ -2,53 +2,53 @@
 
 ## Starters
 
-- Pumpkin goat pepper soup (very spicy)
-- Miniature chicken pies
-- Samosas and spring rolls
-- Turkey meatballs
-- Breads and rolls
-- Stuffed àkàrà (spicy)
+- Pumpkin Goat Pepper Soup (Very spicy)
+- Miniature Chicken Pies
+- Samosas and Spring Rolls
+- Turkey Meatballs
+- Breads and Rolls
+- Stuffed Àkàrà (Spicy)
 
 ## Mains
 
-- Nigerian jollof rice (spicy)
-- Variegated fried rice
-- Native òfadà rice
-- Potato puree fufu
-- Käse spätzle
-- Rosemary potatoes
-- Yam àsáró with prawns
+- Nigerian Jollof Rice (Spicy)
+- Variegated Fried Rice
+- Native Òfàdà Rice
+- Potato Puree Fufu
+- Käsespätzle
+- Rosemary Potatoes
+- Yam Àsáró with Prawns
 
 ## Soups and Sauces
 
-- Assorted òfadà sauce (spicy)
-- Beef ègúsí sauce (spicy)
-- Shrimp èfó rírò
-- Beef stroganoff
-- Lemon pepper sauce
+- Assorted Òfàdà Sauce (Spicy)
+- Beef Ègúsí Sauce (Spicy)
+- Shrimp Ẹ̀fọ́ Rírò
+- Beef Stroganoff
+- Lemon Pepper Sauce
 
-## Meats and Fish
+## Meat and Fish
 
-- Stewed turkey (spicy)
-- Jerk chicken drumsticks (very spicy)
-- Fried hake cutlets
-- Suya skewers (spicy)
+- Stewed Turkey (Spicy)
+- Jerk Chicken Drumsticks (Very spicy)
+- Fried Hake Cutlets
+- Suya Skewers (Spicy)
 
 ## Sides
 
-- Pasta salad
-- Fried plantains
-- Grilled gizzard kebabs (spicy)
-- Herbed corn on the cob
-- Breads and rolls
-- Mixed steamed veggies
-- Coconut tempura shrimps
+- Pasta Salad
+- Fried Plantains
+- Grilled Gizzard Kebabs (Spicy)
+- Herbed Corn on the Cob
+- Breads and Rolls
+- Mixed Steamed Veggies
+- Coconut Tempura Shrimp
 
 ## Desserts
 
-- Fruit cups
-- Lebkuchen brownies (with nuts)
-- Ginger puff-puffs
-- Pumpkin muffins
-- Native coconut candy
-- Lemon blondies
+- Fruit Cups
+- Lebkuchen Brownies (with nuts)
+- Ginger Puff-puffs
+- Pumpkin Muffins
+- Traditional Coconut Candy
+- Lemon Blondies
