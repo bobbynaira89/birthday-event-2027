@@ -1849,3 +1849,130 @@ body.inner-page {
   }
 }
 
+
+/* ==========================================
+   PREMIUM GOLD ACCENTS — ALL PAGES
+   ========================================== */
+
+:root {
+  --premium-gold: linear-gradient(
+    135deg,
+    #93601b 0%,
+    #d4a43c 20%,
+    #ffe6a0 40%,
+    #c38b27 60%,
+    #f5d47c 80%,
+    #99651c 100%
+  );
+}
+
+/* Metallic gold 50 */
+.celebration-name .celebration-number {
+  background: var(--premium-gold) !important;
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+  filter: drop-shadow(0 3px 5px rgba(112, 70, 20, .35));
+  text-shadow: none !important;
+}
+
+/* Gold WELCOME button */
+.celebration-button {
+  background: var(--premium-gold) !important;
+  color: #40260f !important;
+  border: 1px solid #a47738;
+  border-radius: 30px;
+  font-weight: 800;
+  box-shadow: 0 4px 14px rgba(137, 88, 27, .3);
+}
+
+.celebration-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 22px rgba(137, 88, 27, .45);
+}
+
+/* Champagne gold and brown navigation */
+.page-nav {
+  background: linear-gradient(
+    110deg,
+    #f6e5c4,
+    #dfbd80,
+    #c39a60,
+    #f5e3bd
+  ) !important;
+  border: 1px solid #b88a44;
+  border-radius: 12px;
+  padding: 5px 18px;
+  box-shadow: 0 3px 10px rgba(90, 55, 22, .15);
+}
+
+.page-nav > a {
+  color: #50331f !important;
+  font-weight: 700;
+  transition: color .2s, background .2s;
+}
+
+.page-nav > a:hover,
+.page-nav > a[aria-current="page"] {
+  color: #fff8e8 !important;
+  background: #79532e;
+  border-radius: 6px;
+  padding-left: 12px;
+  padding-right: 12px;
+}
+
+.page-nav > a[aria-current="page"]::after {
+  background: var(--premium-gold);
+  height: 2px;
+}
+
+/* Mobile navigation */
+@media (max-width: 640px) {
+  .page-nav {
+    padding: 12px 18px;
+    border-radius: 8px;
+  }
+
+  .menu-toggle {
+    background: var(--premium-gold) !important;
+    border: 1px solid #a47738;
+  }
+
+  .menu-toggle span {
+    background: #50331f;
+  }
+}
+
+
+/* Professional borderless navigation */
+.page-nav {
+  border: none !important;
+  box-shadow: none !important;
+  outline: none !important;
+}
+
+.page-nav > a {
+  border: none !important;
+  box-shadow: none !important;
+}
+
+/* Clean, transparent navigation */
+.page-nav {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  outline: none !important;
+}
+
+.page-nav > a {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  color: #50331f !important;
+}
+
+.page-nav > a:hover,
+.page-nav > a[aria-current="page"] {
+  background: transparent !important;
+  color: #a16b19 !important;
+}
