@@ -1692,3 +1692,160 @@ body.celebration-home,
 body.inner-page {
   overflow-x: hidden;
 }
+/* ==========================================
+   CREAMY CHAMPAGNE GOLD & WARM BROWN THEME
+   All pages — December 2026
+   ========================================== */
+
+:root {
+  --gold: #a47738;
+  --gold-dark: #79532e;
+  --gold-bright: #694326;
+  --gold-light: #795536;
+  --white: #50331f;
+  --gold-metal: linear-gradient(
+    135deg, #f8e8c7, #d9b577, #f2d9a5
+  );
+  --line: rgba(126, 87, 43, .35);
+  --shadow: 0 8px 24px rgba(83, 51, 25, .15);
+}
+
+/* Full-width header and navigation */
+
+.site-header {
+  background: linear-gradient(
+    110deg, #f5e6c9, #d9b77d, #f3dfb8
+  ) !important;
+  color: #50331f;
+  border-bottom: 2px solid #a47738;
+  box-shadow: 0 4px 15px rgba(80, 51, 31, .18);
+}
+
+.site-header a,
+.site-header .brand-copy,
+.site-header .brand-copy strong,
+.site-header .brand-copy small,
+.site-header .page-nav a {
+  color: #50331f !important;
+}
+
+.page-nav {
+  background: rgba(255, 245, 224, .65);
+  border-radius: 8px;
+}
+
+.page-nav a:hover,
+.page-nav a[aria-current="page"] {
+  color: #75451e !important;
+  background: rgba(184, 138, 68, .22);
+}
+
+.menu-toggle {
+  background: #e9d3a5;
+  color: #50331f;
+  border: 1px solid #a47738;
+}
+
+/* Homepage cream content panels */
+
+.celebration-copy,
+.golden-welcome,
+.event-card {
+  background: rgba(255, 247, 230, .94) !important;
+  color: #50331f;
+  border-color: rgba(164, 119, 56, .4);
+  text-shadow: none;
+}
+
+/* Programme, Menu and Hymn panels */
+
+.content-page .section-heading,
+.program-list,
+.menu-group,
+.hymn-copy {
+  background: rgba(255, 247, 230, .95) !important;
+  color: #50331f;
+  border-color: #b88a44;
+  box-shadow: 0 8px 25px rgba(83, 51, 25, .15);
+}
+
+/* Headings and readable brown text */
+
+.celebration-copy *,
+.golden-welcome *,
+.event-card *,
+.content-page .section-heading *,
+.program-list li span,
+.menu-group h2,
+.menu-group li,
+.menu-group em,
+.hymn-copy h2,
+.hymn-copy h3,
+.hymn-copy section p,
+.hymn-copy footer {
+  color: #50331f !important;
+  text-shadow: none;
+}
+
+/* Hymn language buttons */
+
+.language-switcher button,
+.hymn-language-tabs button {
+  background: #f5e6c9;
+  color: #694326;
+  border: 1px solid #a47738;
+}
+
+.language-switcher button:hover,
+.hymn-language-tabs button:hover,
+.language-switcher button[aria-selected="true"],
+.hymn-language-tabs button[aria-selected="true"] {
+  background: #80552e;
+  color: #fff7e6;
+  border-color: #80552e;
+}
+
+/* Programme and menu details */
+
+.program-list li:hover {
+  background: rgba(218, 185, 128, .25);
+}
+
+.program-list li::before {
+  color: #694326;
+  border-color: #a47738;
+}
+
+.menu-group::before {
+  background: #a47738;
+}
+
+/* Matching footer and bottom navigation */
+
+.site-footer,
+.inner-page .site-footer,
+.bottom-event-nav {
+  background: linear-gradient(
+    110deg, #f5e6c9, #d9b77d, #f3dfb8
+  ) !important;
+  color: #50331f !important;
+  border-color: #a47738;
+}
+
+.bottom-event-nav a,
+.bottom-event-nav a > span {
+  color: #50331f;
+}
+
+/* Mobile navigation */
+
+@media (max-width: 640px) {
+  .page-nav {
+    background: #f5e6c9;
+  }
+
+  .page-nav a {
+    color: #50331f !important;
+  }
+}
+
