@@ -76,3 +76,26 @@ if (menuToggle && pageNav) {
     });
   });
 }
+
+/* CLOSE MOBILE MENU WHEN CLICKING OUTSIDE */
+
+document.addEventListener("click", (event) => {
+  if (!menuToggle || !pageNav) return;
+
+  if (
+    !menuToggle.contains(event.target) &&
+    !pageNav.contains(event.target)
+  ) {
+    pageNav.classList.remove("is-open");
+    menuToggle.setAttribute("aria-expanded", "false");
+    menuToggle.setAttribute("aria-label", "Open navigation");
+  }
+});
+
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape" && pageNav && menuToggle) {
+    pageNav.classList.remove("is-open");
+    menuToggle.setAttribute("aria-expanded", "false");
+    menuToggle.setAttribute("aria-label", "Open navigation");
+  }
+});
