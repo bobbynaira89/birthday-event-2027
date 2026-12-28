@@ -1976,3 +1976,654 @@ body.inner-page {
   background: transparent !important;
   color: #a16b19 !important;
 }
+
+/* Final homepage typography refinements */
+.celebration-script {
+  text-transform: none !important;
+}
+
+.celebration-ribbon span {
+  font-size: clamp(13px, 1.6vw, 20px) !important;
+  letter-spacing: 0.06em;
+}
+
+.event-card p {
+  font-size: clamp(16px, 1.2vw, 18px) !important;
+  line-height: 1.6;
+}
+
+/* FINAL MOBILE NAVIGATION FIX */
+@media (max-width: 640px) {
+
+  .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+  }
+
+  .menu-toggle {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    padding: 6px;
+    border-radius: 8px;
+    background: #e9d3a5 !important;
+    border: 1px solid #a47738 !important;
+    cursor: pointer;
+  }
+
+  .menu-toggle span {
+    display: block;
+    width: 20px;
+    height: 2px;
+    margin: 3px 0;
+    background: #50331f !important;
+  }
+
+  .page-nav {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    display: none;
+    flex-direction: column;
+    gap: 4px;
+    padding: 12px;
+    background: #fff5df !important;
+    border: 1px solid #c7a36a !important;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(80, 51, 31, .22) !important;
+    z-index: 1001;
+  }
+
+  .page-nav.is-open {
+    display: flex;
+  }
+
+  .page-nav > a {
+    display: block;
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 6px;
+    color: #50331f !important;
+    background: transparent !important;
+    font-size: 12px;
+    letter-spacing: .08em;
+  }
+
+  .page-nav > a:hover,
+  .page-nav > a[aria-current="page"] {
+    background: #ead4a8 !important;
+    color: #75451e !important;
+  }
+
+  .page-nav > a::after {
+    display: none !important;
+  }
+}
+
+/* Make the capital A in A Golden Celebration clear */
+.celebration-script {
+  font-family: "Georgia", "Times New Roman", serif !important;
+  font-style: italic !important;
+  font-weight: 600 !important;
+  text-transform: none !important;
+}
+
+/* Enlarge the main ABIODUN @ 50 heading */
+.celebration-name {
+  transform: scale(1.08);
+  transform-origin: center;
+}
+
+@media (max-width: 640px) {
+  .celebration-name {
+    transform: scale(1.03);
+  }
+}
+
+/* Larger, bolder branding across all pages */
+.brand-copy strong,
+.brand > span:last-child strong {
+  font-size: clamp(16px, 1.6vw, 21px) !important;
+  font-weight: 800 !important;
+  color: #50331f !important;
+}
+
+.brand-copy small,
+.brand > span:last-child small {
+  font-size: clamp(10px, 1vw, 13px) !important;
+  font-weight: 700 !important;
+}
+
+/* Navigation links */
+.page-nav > a {
+  font-size: clamp(13px, 1.1vw, 16px) !important;
+  font-weight: 800 !important;
+}
+
+/* Footer across all pages */
+.site-footer span {
+  font-size: clamp(17px, 1.7vw, 24px) !important;
+  font-weight: 800 !important;
+}
+
+.site-footer p {
+  font-size: clamp(16px, 1.3vw, 20px) !important;
+  font-weight: 600 !important;
+}
+
+/* Mobile adjustments */
+@media (max-width: 640px) {
+  .brand-copy strong,
+  .brand > span:last-child strong {
+    font-size: 15px !important;
+  }
+
+  .page-nav > a {
+    font-size: 14px !important;
+  }
+}
+
+/* Larger celebration menu typography */
+.menu-group h2,
+.menu-group h3 {
+  font-size: clamp(26px, 3vw, 38px) !important;
+  font-weight: 700 !important;
+}
+
+.menu-group li {
+  font-size: clamp(18px, 1.8vw, 24px) !important;
+  font-weight: 600 !important;
+  line-height: 1.7 !important;
+}
+
+.menu-group em,
+.menu-group small {
+  font-size: 0.85em !important;
+  font-weight: 600 !important;
+}
+
+/* Menu page introduction */
+.content-page .section-heading h1 {
+  font-size: clamp(38px, 5vw, 68px) !important;
+}
+
+.content-page .section-heading p {
+  font-size: clamp(18px, 1.8vw, 24px) !important;
+  line-height: 1.6 !important;
+}
+
+/* ==========================================
+   PROFESSIONAL CELEBRATION MENU
+   ========================================== */
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  align-items: stretch;
+  margin: 30px auto;
+}
+
+.menu-group {
+  padding: clamp(22px, 3vw, 38px) !important;
+  background: #fff7e8 !important;
+  border: 1px solid #c7a064 !important;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(80, 51, 31, .12);
+  min-height: 0;
+}
+
+.menu-group::before {
+  width: 55px;
+  height: 3px;
+  background: #b88a44;
+  border-radius: 3px;
+}
+
+.menu-group h2 {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(26px, 2.6vw, 36px) !important;
+  font-weight: 700 !important;
+  color: #80552e !important;
+  margin: 15px 0 20px;
+  line-height: 1.25;
+}
+
+.menu-group ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.menu-group li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 6px 12px;
+  padding: 12px 0;
+  font-size: clamp(18px, 1.6vw, 23px) !important;
+  font-weight: 600 !important;
+  line-height: 1.45 !important;
+  color: #50331f !important;
+  border-bottom: 1px solid rgba(164, 119, 56, .22);
+}
+
+.menu-group li:last-child {
+  border-bottom: none;
+}
+
+.menu-group em {
+  display: inline-block;
+  padding: 3px 9px;
+  border-radius: 12px;
+  background: #f1e2c6;
+  color: #80552e !important;
+  font-size: 12px !important;
+  font-weight: 600;
+  font-style: normal;
+  white-space: nowrap;
+}
+
+@media (max-width: 700px) {
+  .menu-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .menu-group {
+    padding: 20px !important;
+  }
+
+  .menu-group li {
+    font-size: 18px !important;
+  }
+}
+
+/* ==========================================
+   CONSISTENT PROGRAMME AND MENU TYPOGRAPHY
+   ========================================== */
+
+.program-list li span,
+.menu-group li {
+  font-family: "Playfair Display", Georgia, serif !important;
+  font-size: 17px !important;
+  font-weight: 400 !important;
+  line-height: 1.6 !important;
+  color: #50331f !important;
+}
+
+/* Menu category headings */
+
+.menu-group h2 {
+  font-family: "Playfair Display", Georgia, serif !important;
+  font-size: clamp(24px, 2.5vw, 32px) !important;
+  font-weight: 600 !important;
+  color: #80552e !important;
+}
+
+/* Menu item spacing */
+
+.menu-group li {
+  padding: 12px 0;
+}
+
+/* Menu descriptions and labels */
+
+.menu-group em,
+.menu-group small {
+  font-family: "Playfair Display", Georgia, serif !important;
+  font-size: 14px !important;
+  font-weight: 400 !important;
+}
+
+
+/* ==========================================
+   CONSISTENT CELEBRATION TYPOGRAPHY
+   ========================================== */
+
+.content-page .section-heading p,
+.celebration-copy p,
+.golden-welcome p,
+.event-card p,
+.hymn-copy section p,
+.menu-group li,
+.program-list li span {
+  font-family: "Playfair Display", Georgia, serif !important;
+  font-size: 17px !important;
+  font-weight: 400 !important;
+  line-height: 1.6 !important;
+  color: #50331f !important;
+}
+
+/* Celebration introductory text */
+
+.celebration-copy .eyebrow,
+.golden-welcome .eyebrow,
+.content-page .section-heading .eyebrow {
+  font-family: "Playfair Display", Georgia, serif !important;
+  font-size: 17px !important;
+  font-weight: 400 !important;
+  line-height: 1.6 !important;
+  color: #50331f !important;
+}
+
+
+
+/* Homepage A Golden Celebration — prominent heading */
+.celebration-copy .celebration-script {
+  font-family: "Playfair Display", Georgia, serif !important;
+  font-size: clamp(32px, 5vw, 68px) !important;
+  font-weight: 700 !important;
+  font-style: normal !important;
+  line-height: 1.15 !important;
+  color: #80552e !important;
+  margin: 8px 0 14px !important;
+  text-transform: none !important;
+}
+
+@media (max-width: 640px) {
+  .celebration-copy .celebration-script {
+    font-size: clamp(28px, 8vw, 48px) !important;
+  }
+}
+
+
+/* Stylish single-line homepage celebration heading */
+.celebration-copy .celebration-script {
+  font-family: "Playfair Display", Georgia, serif !important;
+  font-size: clamp(16px, 4.5vw, 52px) !important;
+  font-weight: 600 !important;
+  font-style: italic !important;
+  letter-spacing: -0.035em !important;
+  line-height: 1.2 !important;
+  white-space: nowrap !important;
+  color: #95651f !important;
+  margin: 8px 0 14px !important;
+  text-transform: none !important;
+}
+
+@media (max-width: 640px) {
+  .celebration-copy .celebration-script {
+    font-size: clamp(16px, 6.5vw, 36px) !important;
+  }
+}
+
+
+/* ==========================================
+   HOMEPAGE — ALIGNED CELEBRATION GRID
+   ========================================== */
+
+.golden-welcome,
+.event-links {
+  width: min(590px, 54%);
+  max-width: none;
+  box-sizing: border-box;
+}
+
+.event-links {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 30px 0 45px;
+  align-items: stretch;
+}
+
+.event-links .event-card {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  padding: 20px 14px;
+  display: flex;
+  flex-direction: column;
+}
+
+.event-links .event-card h3 {
+  font-size: clamp(19px, 1.7vw, 24px);
+}
+
+.event-links .event-card .card-cta {
+  margin-top: auto;
+  padding-top: 12px;
+}
+
+/* Tablet */
+@media (max-width: 850px) {
+  .golden-welcome,
+  .event-links {
+    width: 68%;
+  }
+}
+
+/* Mobile */
+@media (max-width: 640px) {
+  .golden-welcome,
+  .event-links {
+    width: 100%;
+  }
+
+  .event-links {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .event-links .event-card {
+    padding: 20px;
+  }
+}
+
+
+/* ==========================================
+   HOMEPAGE — UNIFORM PANEL WIDTH
+   ========================================== */
+
+.home-page {
+  --panel-width: min(590px, 54%);
+}
+
+.home-page .celebration-copy,
+.home-page .golden-welcome,
+.home-page .event-links {
+  width: var(--panel-width) !important;
+  max-width: none !important;
+  box-sizing: border-box;
+}
+
+.home-page .event-links {
+  display: grid !important;
+  grid-template-columns: 1fr !important;
+  gap: 14px;
+}
+
+.home-page .event-links .event-card {
+  width: 100% !important;
+  box-sizing: border-box;
+}
+
+/* Tablet */
+@media (max-width: 850px) {
+  .home-page {
+    --panel-width: 68%;
+  }
+}
+
+/* Mobile */
+@media (max-width: 640px) {
+  .home-page {
+    --panel-width: 100%;
+  }
+}
+
+
+/* ==========================================
+   HOMEPAGE — MATCHED PANEL EDGES
+   ========================================== */
+
+.home-page {
+  --aligned-width: min(590px, 54%);
+}
+
+.home-page .celebration-hero {
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+  grid-template-columns: var(--aligned-width) minmax(0, 1fr);
+}
+
+.home-page .celebration-copy,
+.home-page .golden-welcome,
+.home-page .event-links {
+  width: var(--aligned-width) !important;
+  max-width: none !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  box-sizing: border-box;
+}
+
+.home-page .event-links {
+  display: grid !important;
+  grid-template-columns: 1fr !important;
+  gap: 14px;
+}
+
+.home-page .event-card {
+  width: 100% !important;
+  box-sizing: border-box;
+}
+
+@media (max-width: 850px) {
+  .home-page {
+    --aligned-width: 68%;
+  }
+}
+
+@media (max-width: 640px) {
+  .home-page {
+    --aligned-width: 100%;
+  }
+
+  .home-page .celebration-hero {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* HOMEPAGE — MATCH PROGRAMME PAGE WIDTH */
+
+.home-page {
+  --aligned-width: 100%;
+  --panel-width: 100%;
+}
+
+.home-page .celebration-hero {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+
+.home-page .celebration-copy {
+  width: 100% !important;
+  max-width: none !important;
+  box-sizing: border-box;
+}
+
+.home-page .golden-welcome,
+.home-page .event-links {
+  width: 100% !important;
+  max-width: none !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  box-sizing: border-box;
+}
+
+.home-page .event-links {
+  display: grid !important;
+  grid-template-columns: 1fr !important;
+  gap: 14px;
+}
+
+.home-page .event-links .event-card {
+  width: 100% !important;
+  box-sizing: border-box;
+}
+
+@media (max-width: 640px) {
+  .home-page .celebration-hero {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* HOMEPAGE — MATCH PROGRAMME PAGE WIDTH */
+
+.home-page {
+  --aligned-width: 100%;
+  --panel-width: 100%;
+}
+
+.home-page .celebration-hero {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+
+.home-page .celebration-copy {
+  width: 100% !important;
+  max-width: none !important;
+  box-sizing: border-box;
+}
+
+.home-page .golden-welcome,
+.home-page .event-links {
+  width: 100% !important;
+  max-width: none !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  box-sizing: border-box;
+}
+
+.home-page .event-links {
+  display: grid !important;
+  grid-template-columns: 1fr !important;
+  gap: 14px;
+}
+
+.home-page .event-links .event-card {
+  width: 100% !important;
+  box-sizing: border-box;
+}
+
+@media (max-width: 640px) {
+  .home-page .celebration-hero {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* HOMEPAGE — PREVIOUS LAYOUT, SLIGHTLY WIDER */
+
+@media (min-width: 851px) {
+  .home-page {
+    --aligned-width: min(650px, 60%);
+  }
+
+  .home-page .celebration-hero {
+    grid-template-columns: var(--aligned-width) minmax(0, 1fr);
+    gap: 22px;
+  }
+
+  .home-page .celebration-copy,
+  .home-page .golden-welcome,
+  .home-page .event-links {
+    width: var(--aligned-width) !important;
+    max-width: none !important;
+    box-sizing: border-box;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+  }
+}
+
