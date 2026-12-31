@@ -3,11 +3,13 @@
 ## Starters
 
 - Pumpkin Goat Pepper Soup (Very spicy)
+- Chicken and Herbs Pepper Soup
 - Miniature Chicken Pies
 - Samosas and Spring Rolls
 - Turkey Meatballs
-- Breads and Rolls
-- Stuffed Àkàrà (Spicy)
+- Sweet Rolls
+- Àkàrà Balls
+- Gizzard Kebabs
 
 ## Mains
 
@@ -22,8 +24,8 @@
 ## Soups and Sauces
 
 - Assorted Òfàdà Sauce (Spicy)
-- Beef Ègúsí Sauce (Spicy)
-- Shrimp Ẹ̀fọ́ Rírò
+- Beef Ègúsí Sauce
+- Shrimp Ẹ̀fọ́ Rírò (Spicy)
 - Beef Stroganoff
 - Lemon Pepper Sauce
 
@@ -32,17 +34,16 @@
 - Stewed Turkey (Spicy)
 - Jerk Chicken Drumsticks (Very spicy)
 - Fried Hake Cutlets
-- Suya Skewers (Spicy)
+- Assorted Suya Skewers (Spicy)
+- Turkey Meatballs in Sauce
 
 ## Sides
 
 - Pasta Salad
 - Fried Plantains
-- Grilled Gizzard Kebabs (Spicy)
 - Herbed Corn on the Cob
-- Breads and Rolls
 - Mixed Steamed Veggies
-- Coconut Tempura Shrimp
+- Shrimp on Skewers
 
 ## Desserts
 
@@ -50,5 +51,5 @@
 - Lebkuchen Brownies (with nuts)
 - Ginger Puff-puffs
 - Pumpkin Muffins
-- Traditional Coconut Candy
-- Lemon Blondies
+- Coconut Cookies
+- Tropical Spekulatis Parfait
