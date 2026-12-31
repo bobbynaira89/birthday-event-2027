@@ -2627,3 +2627,261 @@ body.inner-page {
   }
 }
 
+
+/* MOBILE ONLY — REPOSITION EXISTING PORTRAIT */
+
+@media (max-width: 640px) {
+
+  .celebration-home .celebration-hero {
+    display: flex !important;
+    flex-direction: column !important;
+  }
+
+  .celebration-home .celebration-copy {
+    display: contents !important;
+  }
+
+  .celebration-home .celebration-crown {
+    order: 1;
+  }
+
+  .celebration-home .celebration-script {
+    order: 2;
+  }
+
+  .celebration-home .celebration-pretitle {
+    order: 3;
+  }
+
+  .celebration-home .celebration-visual {
+    order: 4;
+    position: relative !important;
+    width: 100% !important;
+    height: auto !important;
+    margin: 12px auto !important;
+  }
+
+  .celebration-home .celebration-name {
+    order: 5;
+  }
+
+  .celebration-home .celebration-ribbon {
+    order: 6;
+  }
+
+  .celebration-home .celebration-message {
+    order: 7;
+  }
+
+  .celebration-home .celebration-date {
+    order: 8;
+  }
+
+  .celebration-home .celebration-time {
+    order: 9;
+  }
+
+  .celebration-home .celebration-button {
+    order: 10;
+  }
+
+  .celebration-home .portrait-frame {
+    position: relative !important;
+    width: 90% !important;
+    max-width: 380px !important;
+    height: auto !important;
+    margin: 0 auto !important;
+  }
+
+  .celebration-home .portrait-inner {
+    height: auto !important;
+  }
+
+  .celebration-home .celebrant-portrait {
+    display: block !important;
+    width: 100% !important;
+    height: auto !important;
+    object-fit: contain !important;
+  }
+
+  .celebration-home .visual-number,
+  .celebration-home .visual-star {
+    display: none !important;
+  }
+
+}
+
+
+/* MOBILE ONLY — SHOW EXISTING PORTRAIT */
+
+@media (max-width: 640px) {
+
+  .celebration-home .celebration-visual {
+    display: grid !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    order: 4 !important;
+  }
+
+}
+
+
+/* Existing portrait — mobile homepage only */
+
+.mobile-celebrant-portrait {
+  display: none;
+}
+
+@media (max-width: 640px) {
+
+  .celebration-home .celebration-visual {
+    display: none !important;
+  }
+
+  .celebration-home .mobile-celebrant-portrait {
+    display: block !important;
+    width: 100%;
+    max-width: 380px;
+    margin: 12px auto;
+    text-align: center;
+  }
+
+  .mobile-celebrant-portrait img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0 auto;
+    border-radius: 12px;
+  }
+
+}
+
+
+/* NEW GOLDEN PORTRAIT — MOBILE ONLY */
+
+@media (max-width: 640px) {
+
+  .celebration-home .mobile-celebrant-portrait {
+    display: block !important;
+    width: 100%;
+    max-width: 480px;
+    margin: 12px auto;
+    padding: 0;
+  }
+
+  .celebration-home .mobile-celebrant-portrait img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 0;
+    border-radius: 0;
+    object-fit: contain;
+  }
+
+  .celebration-home .celebration-visual {
+    display: none !important;
+  }
+
+}
+
+
+/* MOBILE HOMEPAGE — CREAMY GOLD BACKGROUND */
+
+@media (max-width: 640px) {
+
+  .celebration-home .celebration-hero {
+    background: linear-gradient(
+      180deg,
+      #fff9e9 0%,
+      #f8e8c3 35%,
+      #f2d89e 70%,
+      #fff5df 100%
+    ) !important;
+  }
+
+}
+
+
+/* ==========================================
+   MOBILE HOMEPAGE — CORRECT PORTRAIT ORDER
+   ========================================== */
+
+@media (max-width: 640px) {
+
+  .celebration-home .celebration-crown {
+    order: 1 !important;
+  }
+
+  .celebration-home .celebration-script {
+    order: 2 !important;
+  }
+
+  .celebration-home .mobile-celebrant-portrait {
+    order: 3 !important;
+    display: block !important;
+    width: 100% !important;
+    max-width: 380px !important;
+    margin: 12px auto !important;
+  }
+
+  .celebration-home .celebration-pretitle {
+    order: 4 !important;
+  }
+
+  .celebration-home .celebration-name {
+    order: 5 !important;
+  }
+
+}
+
+/* MOBILE HOMEPAGE — TRANSPARENT BACKGROUND */
+
+@media (max-width: 640px) {
+  .home-page .celebration-hero {
+    background: transparent !important;
+  }
+
+  .home-page .celebration-copy {
+    background: transparent !important;
+  }
+}
+
+/* RESTORE MOBILE HOMEPAGE — CREAMY GOLD BACKGROUND */
+@media (max-width: 640px) {
+  .home-page .celebration-hero {
+    background: linear-gradient(
+      180deg,
+      #fff9e9 0%,
+      #f8e8c3 35%,
+      #f2d89e 70%,
+      #fff5df 100%
+    ) !important;
+  }
+}
+
+/* MOBILE HOMEPAGE — MATCH WEBSITE BACKGROUND */
+@media (max-width: 640px) {
+
+  .home-page .celebration-hero {
+    background: transparent !important;
+  }
+
+  .home-page .celebration-copy {
+    background: transparent !important;
+  }
+
+}
+
+/* MOBILE HOMEPAGE — MATCH FIFTY YEARS OF BLESSINGS */
+
+@media (max-width: 640px) {
+
+  .celebration-home .celebration-hero {
+    background: rgba(255, 247, 230, .94) !important;
+  }
+
+  .celebration-home .celebration-copy {
+    background: transparent !important;
+  }
+
+}
