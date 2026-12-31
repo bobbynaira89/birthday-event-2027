@@ -9,7 +9,7 @@
 - Turkey Meatballs
 - Sweet Rolls
 - Àkàrà Balls
-- Gizzard Kebabs
+- Gizzard Kebobs
 
 ## Mains
 
