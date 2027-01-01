@@ -52,4 +52,3 @@
 - Ginger Puff-puffs
 - Pumpkin Muffins
 - Coconut Cookies
-- Tropical Spekulatis Parfait
